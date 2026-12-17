@@ -1,0 +1,1 @@
+Build entry 2 for make.fun bounty u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364 "Your Pillow Texts You at Midnight": one funny line under 140 characters ending with a period, written by main.py to $MAKEFUN_OUTPUT_DIR/entry.txt. Title: The Soup Podcast? Receipts. Fresh kit, README with three live slug-prefixed make.fun badges and bounty link, MIT license.
